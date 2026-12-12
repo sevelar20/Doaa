@@ -756,10 +756,12 @@ body{
     else if(state === 'loading'){ btn.classList.add('loading'); btn.innerHTML = SVG_LOAD; }
   }
 
-  function buildEveryAyahUrl(surah, ayah){
-    var s = String(surah).padStart(3,'0');
-    var a = String(ayah).padStart(3,'0');
-    return 'https://everyayah.com/data/Alafasy_128kbps/' + s + a + '.mp3';
+function buildEveryAyahUrl(surah, ayah) {
+  var s = String(surah).padStart(3, '0');
+  var a = String(ayah).padStart(3, '0');
+  // تغییر سرور به یک لینک پایدارتر
+  return 'https://download.quranicaudio.com/quran/mishaari_raashid_al_3afaasee/' + s + a + '.mp3';
+}
   }
 
   function playTTS(item, btn){
